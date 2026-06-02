@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+osmnx
+geopandas
+pandas
+numpy
+shapely
+requests
